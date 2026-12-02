@@ -4,7 +4,7 @@
 
 Aquí comparto mis proyectos y el código detrás de cada uno.
 
-[Ver todos mis repositorios](https://github.com/yefersonDcas?tab=repositories)
+**[Explorar proyectos](#proyectos)** · [Ver todos mis repositorios](https://github.com/yefersonDcas?tab=repositories)
 
 ## Proyectos
 
@@ -13,6 +13,15 @@ Aquí comparto mis proyectos y el código detrás de cada uno.
 Una web con una portada que responde al cursor y una galería que muestra mis repositorios públicos de GitHub.
 
 `HTML` · `CSS` · `JavaScript` · **[Ver código del proyecto](docs/)**
+
+![Captura de la portada del Portafolio orbital, con un horizonte azul y un acceso a los proyectos.](docs/assets/portfolio-preview.jpg)
+
+<details>
+<summary>Ver el recorrido en movimiento</summary>
+
+![El cursor recorre la portada y pulsa «Explorar proyectos» para llegar a la ficha del portafolio.](docs/assets/portfolio-demo.gif)
+
+</details>
 
 <details>
 <summary>Cómo está hecho</summary>
