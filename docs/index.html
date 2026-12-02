@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070910">
+  <meta name="description" content="Portafolio de Yeferson. Explora sus proyectos públicos y el código en GitHub.">
+  <title>Yeferson · Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body data-motion="off">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <nav class="frame top-nav" aria-label="Navegación principal">
+      <a class="identity" href="#inicio" aria-label="Yeferson, inicio">
+        <span class="monogram" aria-hidden="true">Y</span>
+        <span>yeferson<span class="handle-suffix">Dcas</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="https://github.com/yefersonDcas">GitHub</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-scene" aria-hidden="true">
+        <img class="hero-art" src="assets/hero.jpg" width="1536" height="1024" alt="" fetchpriority="high">
+      </div>
+      <div class="frame hero-layout">
+        <div class="hero-copy">
+          <p class="overline">Portafolio</p>
+          <h1 id="hero-title">Yeferson<span>.</span></h1>
+          <p class="tagline">Explora mis proyectos y el código detrás de cada uno.</p>
+          <a class="button" href="#proyectos">Explorar proyectos</a>
+        </div>
+        <div class="hero-toolbar">
+          <button class="motion-control" type="button" hidden>Pausar movimiento</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects frame" id="proyectos" tabindex="-1" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Proyectos</h2>
+        <a class="text-link" href="https://github.com/yefersonDcas?tab=repositories">Todos en GitHub</a>
+      </div>
+
+      <article class="feature">
+        <div class="feature-image" aria-hidden="true"></div>
+        <div class="feature-copy">
+          <p class="overline">Proyecto destacado</p>
+          <h3>Este portafolio</h3>
+          <p>Una experiencia web con una portada que responde al cursor y una galería conectada a GitHub.</p>
+          <ul class="tags" aria-label="Tecnologías">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <a class="text-link" href="https://github.com/yefersonDcas/yefersonDcas/tree/main/docs" aria-label="Ver código de este portafolio en GitHub">Ver código</a>
+        </div>
+      </article>
+
+      <div class="repository-section">
+        <h3>Repositorios recientes</h3>
+        <p class="repository-status" role="status"><a class="text-link" href="https://github.com/yefersonDcas?tab=repositories">Ver repositorios en GitHub</a></p>
+        <ul class="repositories" hidden></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-content">
+      <span>Yeferson</span>
+      <a class="text-link" href="https://github.com/yefersonDcas">Perfil en GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

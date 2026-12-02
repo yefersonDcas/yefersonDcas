@@ -1,16 +1,23 @@
-## Hi there 👋
+[![Horizonte azul desde la órbita. Ir a proyectos.](docs/assets/profile-banner.jpg)](#proyectos)
 
-<!--
-**yefersonDcas/yefersonDcas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Yeferson
 
-Here are some ideas to get you started:
+Aquí comparto mis proyectos y el código detrás de cada uno.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Ver todos mis repositorios](https://github.com/yefersonDcas?tab=repositories)
+
+## Proyectos
+
+### Portafolio orbital
+
+Una web con una portada que responde al cursor y una galería que muestra mis repositorios públicos de GitHub.
+
+`HTML` · `CSS` · `JavaScript` · **[Ver código del proyecto](docs/)**
+
+<details>
+<summary>Cómo está hecho</summary>
+
+- La [portada](docs/styles.css) se adapta a pantallas pequeñas y permite pausar el movimiento.
+- La [galería](docs/portfolio.js) consulta la API pública de GitHub y ofrece un enlace directo a los repositorios si la consulta falla.
+
+</details>
