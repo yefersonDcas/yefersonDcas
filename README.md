@@ -19,8 +19,8 @@
       <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yefersonDcas&amp;timeZone=America%2FBogota&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D" alt="Commits por hora en el horario de Bogotá">
     </p>
     <p>
-      <img width="440" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D" alt="Resumen de contribuciones públicas">
-      <img width="330" src="https://streak-stats.demolab.com/?user=yefersonDcas&amp;theme=dark&amp;background=182223&amp;border=3B514D&amp;stroke=3B514D&amp;ring=8CCABB&amp;fire=DFB199&amp;currStreakNum=E5EEEB&amp;sideNums=E5EEEB&amp;currStreakLabel=ACDBCE&amp;sideLabels=ACDBCE&amp;dates=B1C5BE&amp;locale=es&amp;card_width=520&amp;card_height=170&amp;disable_animations=true" alt="Contribuciones totales, racha actual y racha más larga">
+      <img width="440" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D" alt="Resumen de contribuciones públicas">
+      <img width="330" align="middle" src="https://streak-stats.demolab.com/?user=yefersonDcas&amp;theme=dark&amp;background=182223&amp;border=3B514D&amp;stroke=3B514D&amp;ring=8CCABB&amp;fire=DFB199&amp;currStreakNum=E5EEEB&amp;sideNums=E5EEEB&amp;currStreakLabel=ACDBCE&amp;sideLabels=ACDBCE&amp;dates=B1C5BE&amp;locale=es&amp;card_width=520&amp;card_height=170&amp;disable_animations=true" alt="Contribuciones totales, racha actual y racha más larga">
     </p>
     <h3>Tecnologías</h3>
     <p>
