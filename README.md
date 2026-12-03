@@ -8,17 +8,23 @@
 </p>
 
 <p align="center">
-  <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías: JavaScript, Three.js, WebGL, Node.js, Express y MySQL.">
+  <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías: HTML, CSS, JavaScript, Three.js, WebGL, Node.js, Express, MySQL y Git.">
 </p>
 
 <p align="center">
-  <a href="#proyectos-destacados">Explorar proyectos</a> ·
-  <a href="https://github.com/yefersonDcas?tab=repositories">Ver repositorios</a>
+  <a href="#proyectos-destacados"><img src="assets/navegacion/explorar-proyectos.svg" width="192" alt="Explorar proyectos"></a>
+  <a href="https://github.com/yefersonDcas?tab=repositories"><img src="assets/navegacion/ver-repositorios.svg" width="174" alt="Ver repositorios"></a>
 </p>
 
 <div align="center">
   <details>
-    <summary><kbd><strong>Más información</strong></kbd></summary>
+    <summary>
+      <!-- picture mantiene la imagen como parte del control desplegable en GitHub. -->
+      <picture>
+        <source srcset="assets/navegacion/mas-informacion.svg">
+        <img src="assets/navegacion/mas-informacion.svg" width="174" align="middle" alt="Más información">
+      </picture>
+    </summary>
     <h3>Actividad en GitHub</h3>
     <p>
       <picture>
@@ -44,10 +50,6 @@
         <img width="330" align="middle" src="https://streak-stats.demolab.com/?user=yefersonDcas&amp;theme=dark&amp;background=182223&amp;border=3B514D&amp;stroke=3B514D&amp;ring=8CCABB&amp;fire=DFB199&amp;currStreakNum=E5EEEB&amp;sideNums=E5EEEB&amp;currStreakLabel=ACDBCE&amp;sideLabels=ACDBCE&amp;dates=B1C5BE&amp;locale=es&amp;card_width=520&amp;card_height=170&amp;disable_animations=true" alt="Contribuciones totales, racha actual y racha más larga">
       </picture>
     </p>
-    <h3>Tecnologías</h3>
-    <p>
-      <img width="320" src="https://skillicons.dev/icons?i=html,css,js,threejs,nodejs,express,mysql,git&amp;theme=dark&amp;perline=8" alt="HTML, CSS, JavaScript, Three.js, Node.js, Express, MySQL y Git">
-    </p>
     <p>En <strong>Umbral</strong>, la interfaz permite recorrer el museo en español o inglés e incluye una vista 2D.</p>
     <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
   </details>
@@ -55,21 +57,32 @@
 
 ## Proyectos destacados
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Umbral Showcase360</h3>
-      <p>Museo web bilingüe con tres salas 3D, seis obras y una visita guiada.</p>
-      <p><code>JavaScript</code> <code>Three.js</code> <code>WebGL</code></p>
-      <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/"><strong>Visitar el museo</strong></a> ·
-      <a href="https://github.com/yefersonDcas/Umbral-SHOWCASE360">Código de Umbral</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>LogiRed</h3>
-      <p>Aplicación de paquetería con microservicios REST. Mi aporte fue el servicio de envíos.</p>
-      <p><code>Node.js</code> <code>Express</code> <code>MySQL</code></p>
-      <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4/tree/main/ms-envios"><strong>Ver servicio de envíos</strong></a> ·
-      <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4">Código de LogiRed</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/">
+    <img src="assets/proyectos/umbral.svg" width="780" alt="Umbral Showcase360. Visitar el museo 3D.">
+  </a>
+</p>
+
+Museo web bilingüe con tres salas 3D, seis obras y una visita guiada.
+
+`JavaScript` `Three.js` `WebGL`
+
+<p>
+  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/"><img src="assets/proyectos/botones/visitar-museo.svg" width="170" alt="Visitar el museo"></a>
+  <a href="https://github.com/yefersonDcas/Umbral-SHOWCASE360"><img src="assets/proyectos/botones/codigo-umbral.svg" width="186" alt="Código de Umbral"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4/tree/main/ms-envios">
+    <img src="assets/proyectos/logired.svg" width="780" alt="LogiRed. Ver el servicio de envíos.">
+  </a>
+</p>
+
+Aplicación de paquetería con microservicios REST. Mi aporte fue el servicio de envíos.
+
+`Node.js` `Express` `MySQL`
+
+<p>
+  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4/tree/main/ms-envios"><img src="assets/proyectos/botones/servicio-envios.svg" width="214" alt="Ver servicio de envíos"></a>
+  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4"><img src="assets/proyectos/botones/codigo-logired.svg" width="186" alt="Código de LogiRed"></a>
+</p>

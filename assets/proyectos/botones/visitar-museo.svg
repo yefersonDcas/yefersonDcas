@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="44" viewBox="0 0 170 44" role="img" aria-labelledby="title">
+  <title id="title">Visitar el museo</title>
+  <defs>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#38574b"/>
+      <stop offset="1" stop-color="#20342f"/>
+    </linearGradient>
+    <linearGradient id="borde" x2="0" y2="1">
+      <stop stop-color="#c19d84"/>
+      <stop offset="1" stop-color="#516f63"/>
+    </linearGradient>
+    <linearGradient id="luz">
+      <stop stop-color="#bde9d6" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#d4f5df" stop-opacity=".32"/>
+      <stop offset=".61" stop-color="#dfb199" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#dfb199" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pastilla">
+      <rect x="1" y="1" width="168" height="39" rx="19.5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .destello { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .destello { animation: barrer 7.5s linear infinite; }
+    }
+    @keyframes barrer {
+      0% { opacity: 0; transform: translateX(-76px); }
+      3%, 14% { opacity: 1; }
+      19%, 100% { opacity: 0; transform: translateX(170px); }
+    }
+  </style>
+  <rect x=".5" y="3.5" width="169" height="40" rx="20" fill="#0e1818"/>
+  <rect x=".5" y=".5" width="169" height="40" rx="20" fill="url(#base)" stroke="url(#borde)"/>
+  <g clip-path="url(#pastilla)">
+    <path class="destello" d="M0 0h48l26 41H26Z" fill="url(#luz)"/>
+  </g>
+  <rect x="9" y="8" width="25" height="25" rx="8" fill="#1d302b" stroke="#668477"/>
+  <path d="M13.5 18.5l8-4.5 8 4.5ZM14 27h15m-12.5-6.5v4.4m5-4.4v4.4m5-4.4v4.4"
+        fill="none" stroke="#e3b495" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="43" y="26" fill="#f1f6f3" font-family="system-ui, Segoe UI, sans-serif"
+        font-size="15" font-weight="650">Visitar el museo</text>
+</svg>

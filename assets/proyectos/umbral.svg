@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="174" viewBox="0 0 780 174" role="img" aria-labelledby="title">
+  <title id="title">Umbral Showcase360. Museo web 3D.</title>
+  <desc>La galería reúne miniaturas de Pliegue, Órbita y Horizonte, tres obras del museo.</desc>
+  <defs>
+    <linearGradient id="fondo" x2="1" y2="1">
+      <stop stop-color="#182b29"/>
+      <stop offset="1" stop-color="#101b1d"/>
+    </linearGradient>
+    <radialGradient id="menta">
+      <stop stop-color="#487f6a" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#487f6a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brillo">
+      <stop stop-color="#8ccabb"/>
+      <stop offset=".58" stop-color="#c3e6d7"/>
+      <stop offset="1" stop-color="#dfb199"/>
+    </linearGradient>
+    <pattern id="puntos" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#bfe6d1" opacity=".22"/>
+    </pattern>
+    <clipPath id="marco">
+      <rect x="1" y="1" width="778" height="172" rx="16"/>
+    </clipPath>
+
+    <!-- Miniaturas de las obras de Umbral, en umbral/dist/art. -->
+    <radialGradient id="orbita-disco" cx="35%" cy="25%" r="85%">
+      <stop stop-color="#db6c46"/>
+      <stop offset="1" stop-color="#a9432c"/>
+    </radialGradient>
+    <symbol id="orbita" viewBox="0 0 800 1000">
+      <path fill="#e8dfce" d="M0 0h800v1000H0z"/>
+      <path fill="#eee7d9" d="M0 0h800v646L0 819z"/>
+      <circle cx="432" cy="427" r="254" fill="url(#orbita-disco)"/>
+      <ellipse cx="366" cy="487" rx="156" ry="347" transform="rotate(-31 366 487)"
+               fill="none" stroke="#272b27" stroke-width="53"/>
+      <path d="M189 775h415" stroke="#35352e" stroke-width="2"/>
+      <circle cx="636" cy="736" r="17" fill="#ad4b32"/>
+    </symbol>
+    <linearGradient id="pliegue-cinta" x2="1" y2=".2">
+      <stop stop-color="#34462b"/>
+      <stop offset=".48" stop-color="#879365"/>
+      <stop offset="1" stop-color="#b4b58a"/>
+    </linearGradient>
+    <linearGradient id="pliegue-sombra" x2="1" y2="1">
+      <stop stop-color="#797957"/>
+      <stop offset="1" stop-color="#263e29"/>
+    </linearGradient>
+    <symbol id="pliegue" viewBox="0 0 800 1000">
+      <path fill="#cfc4ad" d="M0 0h800v1000H0z"/>
+      <path fill="#e7dfc9" d="M0 0h800v1000H0z" opacity=".45"/>
+      <ellipse cx="425" cy="819" rx="221" ry="27" fill="#4c503a" opacity=".13"/>
+      <path fill="url(#pliegue-cinta)"
+            d="M594 151C416 84 169 201 203 386c26 147 288 139 297 279 7 98-98 152-207 106l-60 94c192 83 400-40 377-219-20-152-285-163-294-288-8-104 131-153 245-111z"/>
+      <path fill="url(#pliegue-sombra)" d="M203 386c15 83 105 116 186 152-88-82-131-157-72-256-89 54-124 83-114 104z"/>
+      <path fill="#3e5031" d="M500 665c6 84-73 136-168 119 112 56 192 30 242-38 45-62 25-123-4-155 16 44-15 62-70 74z"/>
+      <path d="M594 151C416 84 169 201 203 386" fill="none" stroke="#bdc19a" stroke-width="3" opacity=".6"/>
+    </symbol>
+    <linearGradient id="horizonte-cielo" x2="0" y2="1">
+      <stop stop-color="#e1d6bd"/>
+      <stop offset="1" stop-color="#f5e5c3"/>
+    </linearGradient>
+    <symbol id="horizonte" viewBox="0 0 800 1000">
+      <path fill="url(#horizonte-cielo)" d="M0 0h800v1000H0z"/>
+      <circle cx="563" cy="278" r="69" fill="#cd6b44" opacity=".9"/>
+      <path fill="#b8ad83" d="M0 458c147-29 232 19 387-1 150-19 235-34 413-3v546H0z"/>
+      <path fill="#7d8460" d="M0 524c205 14 352-22 488-9 133 13 240 3 312-3v488H0z"/>
+      <path fill="#344f45" d="M0 613c111-12 207 9 314 1 187-15 293-14 486-2v388H0z"/>
+      <path fill="#455c4c" d="M0 688c187-6 377 24 532 3 92-12 164-9 268 5v304H0z"/>
+      <path fill="#ca9870" d="M0 794c153-20 280-2 412-5 179-3 270-27 388-12v223H0z"/>
+      <path fill="#9b6447" d="M0 857c231-15 411 11 800-8v151H0z"/>
+      <path fill="#3d4435" d="M0 955c260 12 508-32 800-6v51H0z"/>
+    </symbol>
+  </defs>
+  <style>
+    .destello { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .destello { opacity: 1; animation: recorrer 10s linear infinite; }
+    }
+    @keyframes recorrer { to { stroke-dashoffset: -100; } }
+  </style>
+  <rect x=".5" y=".5" width="779" height="173" rx="16.5" fill="url(#fondo)" stroke="#354d48"/>
+  <g clip-path="url(#marco)">
+    <ellipse cx="626" cy="88" rx="237" ry="142" fill="url(#menta)"/>
+    <rect x="440" width="340" height="174" fill="url(#puntos)"/>
+  </g>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="36" y="48" fill="#b9dcd1" font-size="17" font-weight="650" letter-spacing="1.4">MUSEO WEB 3D</text>
+    <text x="33" y="104" fill="#f1f6f3" font-size="44" font-weight="750" letter-spacing="-1.5">Umbral Showcase360</text>
+    <text x="36" y="139" fill="#bdd9ce" font-size="22">Galería de arte interactiva</text>
+  </g>
+  <path d="M495 128H746M495 128L477 145H764L746 128M535 128L523 145M620 128V145M705 128L717 145"
+        fill="none" stroke="#77aa99" stroke-opacity=".5"/>
+  <g fill="#122321" stroke="#7ca99a">
+    <rect x="502" y="37" width="60" height="75" rx="2"/>
+    <rect x="583" y="23" width="74" height="91.5" rx="2" stroke="#d7af93"/>
+    <rect x="679" y="37" width="60" height="75" rx="2"/>
+  </g>
+  <use href="#pliegue" x="506" y="42" width="52" height="65"/>
+  <use href="#orbita" x="587" y="27.5" width="66" height="82.5"/>
+  <use href="#horizonte" x="683" y="42" width="52" height="65"/>
+  <path d="M525 118h14m71 3h20m72-3h14" fill="none" stroke="#9abfb2" stroke-opacity=".7"/>
+  <rect class="destello" x="1.5" y="1.5" width="777" height="171" rx="16" pathLength="100"
+        fill="none" stroke="url(#brillo)" stroke-width="1.6" stroke-opacity=".82"
+        stroke-linecap="round" stroke-dasharray="8 92"/>
+</svg>
