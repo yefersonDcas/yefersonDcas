@@ -1,14 +1,14 @@
 <h1 align="center">
-  <img src="assets/perfil-encabezado.svg" width="780" alt="Yeferson Casso. Experiencias web 3D y desarrollo de APIs.">
+  <img src="assets/perfil-encabezado.svg" width="780" alt="Yeferson David Casso Ruiz. Ing. Multimedia UAO. Cali, Colombia. Diseño Web 3D, Modelador 3D y Animador 2D.">
 </h1>
 
 <p align="center">
-  <img src="assets/perfil-sobre-mi.svg" width="484" align="middle" alt="Sobre mí. Interfaces para explorar y servicios para conectar datos. Umbral y LogiRed.">
+  <img src="assets/perfil-sobre-mi.svg" width="484" align="middle" alt="Sobre mí. Pasión por los diseños inmersivos e interactivos. Mis metas son crear experiencias web inmersivas y vivir la vida a gusto y sin límites.">
   <img src="assets/perfil-ilustracion.svg" width="288" align="middle" alt="">
 </p>
 
 <p align="center">
-  <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías: HTML, CSS, JavaScript, Three.js, WebGL, Node.js, Express, MySQL y Git.">
+  <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías y herramientas. HTML, CSS, Unity, Blender, WebGL, JavaScript, Node.js, Photoshop, Illustrator y Adobe Premiere.">
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
     <p>
       <picture>
         <source srcset="assets/actividad/estadisticas.svg">
-        <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=stagger&amp;duration=1.8" alt="Estadísticas de GitHub de Yeferson Casso">
+        <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=stagger&amp;duration=1.8" alt="Estadísticas de GitHub de Yeferson David Casso Ruiz">
       </picture>
       <picture>
         <source srcset="assets/actividad/lenguajes.svg">
