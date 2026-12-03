@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="190" viewBox="0 0 780 190" role="img" aria-labelledby="title">
+  <title id="title">Yeferson Casso. Experiencias web 3D y desarrollo de APIs.</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111b1d"/>
+      <stop offset=".58" stop-color="#182b29"/>
+      <stop offset="1" stop-color="#0d1919"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#73c8ac" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#73c8ac" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#9cddc5" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#bdecd8" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#9cddc5" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="pin-grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".65" fill="#a3baaf" opacity=".22"/>
+    </pattern>
+    <clipPath id="panel">
+      <rect width="780" height="190" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .glow { opacity: .6; }
+    .beam { opacity: 0; }
+    .spark { opacity: .55; }
+    @media (prefers-reduced-motion: no-preference) {
+      .glow { animation: glow 8s ease-in-out infinite alternate; }
+      .beam { animation: sweep 8s ease-in-out infinite; }
+      .spark { animation: glimmer 5s ease-in-out infinite alternate; }
+      .spark-late { animation-delay: -2s; }
+    }
+    @keyframes glow {
+      from { opacity: .34; }
+      to { opacity: .8; }
+    }
+    @keyframes sweep {
+      0% { opacity: 0; transform: translateX(-180px); }
+      20%, 74% { opacity: .85; }
+      100% { opacity: 0; transform: translateX(780px); }
+    }
+    @keyframes glimmer {
+      0%, 25% { opacity: .31; }
+      75%, 100% { opacity: .87; }
+    }
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="780" height="190" fill="url(#surface)"/>
+    <rect x="424" width="356" height="190" fill="url(#pin-grid)"/>
+    <ellipse class="glow" cx="640" cy="88" rx="251" ry="143" fill="url(#light)"/>
+    <path d="M452 159 H510 L532 137 H591 M539 30 H686 L708 52 H766 M682 150 H734 L756 128 H795"
+          fill="none" stroke="#6a9b8a" stroke-opacity=".34"/>
+    <g fill="none" stroke-width="1.2" stroke-linejoin="round">
+      <path d="M529 115 L610 75 H728 L646 115Z M529 115 V128 H646 L728 87 V75 M646 115 V128"
+            fill="#172e29" stroke="#528576"/>
+      <path d="M549 90 L625 51 H735 L660 90Z M549 90 V102 H660 L735 63 V51 M660 90 V102"
+            fill="#183b32" stroke="#88b9a5"/>
+      <path d="M630 51 L662 35 H712 L680 51Z M604 121 H637 L627 126 H594Z"
+            fill="#bb876a" fill-opacity=".38" stroke="#d4a487"/>
+    </g>
+    <circle class="spark" cx="510" cy="159" r="2.7" fill="#a4d7c1"/>
+    <circle class="spark spark-late" cx="708" cy="52" r="2.3" fill="#e8af90"/>
+    <circle class="spark" cx="734" cy="150" r="2" fill="#a4d7c1"/>
+    <rect class="beam" x="0" y="188" width="140" height="2" fill="url(#beam)"/>
+  </g>
+  <rect x=".5" y=".5" width="779" height="189" rx="17.5" fill="none" stroke="#354d48"/>
+  <rect x="37" y="46" width="29" height="3" rx="1.5" fill="#d9a083"/>
+  <g font-family="system-ui, Segoe UI, sans-serif">
+    <text x="36" y="109" fill="#f1f6f3" font-size="55" font-weight="750" letter-spacing="-2">
+      Yeferson Casso
+    </text>
+    <text x="39" y="146" fill="#b8dcd1" font-size="23">
+      Experiencias web 3D y desarrollo de APIs
+    </text>
+  </g>
+</svg>

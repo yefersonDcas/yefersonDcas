@@ -1,8 +1,15 @@
-![Composición de módulos de grafito, vidrio verde menta y cobre.](assets/cabecera.jpg)
+<h1 align="center">
+  <img src="assets/perfil-encabezado.svg" width="780" alt="Yeferson Casso. Experiencias web 3D y desarrollo de APIs.">
+</h1>
 
-<h1 align="center">Yeferson Casso</h1>
+<p align="center">
+  <img src="assets/perfil-sobre-mi.svg" width="484" align="middle" alt="Sobre mí. Interfaces para explorar y servicios para conectar datos. Umbral y LogiRed.">
+  <img src="assets/perfil-ilustracion.svg" width="288" align="middle" alt="">
+</p>
 
-<p align="center"><strong>Experiencias web 3D y desarrollo de APIs</strong></p>
+<p align="center">
+  <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías: JavaScript, Three.js, WebGL, Node.js, Express y MySQL.">
+</p>
 
 <p align="center">
   <a href="#proyectos-destacados">Explorar proyectos</a> ·

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="174" viewBox="0 0 288 174" role="img" aria-labelledby="title">
+  <title id="title">Ilustración animada de módulos geométricos en grafito, menta y cobre.</title>
+  <defs>
+    <radialGradient id="surface" cx=".55" cy=".34" r=".82">
+      <stop stop-color="#25473d"/>
+      <stop offset="1" stop-color="#101b1d"/>
+    </radialGradient>
+    <linearGradient id="mint" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#77bda6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#a3e4c9" stop-opacity=".13"/>
+    </linearGradient>
+    <linearGradient id="copper" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#efc2a3"/>
+      <stop offset="1" stop-color="#8f5e4f"/>
+    </linearGradient>
+    <pattern id="pin-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".6" fill="#bfe6d1" opacity=".23"/>
+    </pattern>
+  </defs>
+  <style>
+    .trace { opacity: .7; }
+    @media (prefers-reduced-motion: no-preference) {
+      .layer { animation: float 6s ease-in-out infinite alternate; }
+      .trace { animation: trace 5s ease-in-out infinite; }
+    }
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-5px); }
+    }
+    @keyframes trace {
+      0%, 100% { opacity: .32; stroke-dashoffset: 58; }
+      50% { opacity: .88; stroke-dashoffset: -12; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="287" height="173" rx="17.5" fill="url(#surface)" stroke="#354d48"/>
+  <rect x="1" y="1" width="286" height="172" rx="17" fill="url(#pin-grid)"/>
+  <path d="M20 135 H57 L68 124 H120 M188 48 H218 L232 34 H267"
+        fill="none" stroke="#78a897" stroke-opacity=".48"/>
+  <path class="trace" d="M20 135 H57 L68 124 H120 M188 48 H218 L232 34 H267"
+        fill="none" stroke="#a3e4c9" stroke-width="1.6" stroke-dasharray="29 66"/>
+  <path d="M75 111 L144 143 L215 109 L144 78Z" fill="#0c1717" stroke="#42665e"/>
+  <path d="M75 111 V122 L144 154 L215 120 V109 M144 143 V154"
+        fill="none" stroke="#42665e"/>
+  <g class="layer" stroke-linejoin="round">
+    <path d="M67 88 L144 123 L223 86 L144 51Z" fill="url(#mint)" stroke="#9ac9b7"/>
+    <path d="M67 88 V100 L144 135 L223 98 V86 M144 123 V135"
+          fill="none" stroke="#79ac99"/>
+    <path d="M109 71 L144 87 L181 70 L144 54Z" fill="url(#copper)" stroke="#deb297"/>
+    <path d="M109 71 V78 L144 94 L181 77 V70 M144 87 V94"
+          fill="none" stroke="#deb297"/>
+    <path d="M87 91 L142 116 L205 87" fill="none" stroke="#abd8c6" stroke-opacity=".6"/>
+  </g>
+  <circle cx="57" cy="135" r="2.5" fill="#9ad2bd"/>
+  <circle cx="232" cy="34" r="2.5" fill="#d9a083"/>
+</svg>
