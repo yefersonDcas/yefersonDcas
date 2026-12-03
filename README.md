@@ -9,6 +9,14 @@
   <a href="https://github.com/yefersonDcas?tab=repositories">Ver repositorios</a>
 </p>
 
+<div align="center">
+  <details>
+    <summary><kbd><strong>Más información</strong></kbd></summary>
+    <p>En <strong>Umbral</strong>, la interfaz permite recorrer el museo en español o inglés e incluye una vista 2D.</p>
+    <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
+  </details>
+</div>
+
 ## Proyectos destacados
 
 <table width="100%">
@@ -29,10 +37,3 @@
     </td>
   </tr>
 </table>
-
-<details>
-<summary><strong>Más sobre mí</strong></summary>
-
-Estos proyectos muestran dos áreas en las que he trabajado. En **Umbral**, la interfaz permite recorrer el museo en español o inglés e incluye una vista 2D. En **LogiRed**, el servicio de envíos conecta clientes y conductores mediante APIs REST.
-
-</details>
