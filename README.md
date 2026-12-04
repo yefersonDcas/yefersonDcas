@@ -11,8 +11,53 @@
   <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías y herramientas. HTML, CSS, Unity, Blender, WebGL, JavaScript, Node.js, Photoshop, Illustrator y Adobe Premiere.">
 </p>
 
+<div align="center">
+<details>
+  <summary>
+    <picture>
+      <source srcset="assets/navegacion/explorar-proyectos.svg">
+      <img src="assets/navegacion/explorar-proyectos.svg" width="192" align="middle" alt="Explorar proyectos">
+    </picture>
+  </summary>
+<div align="left">
+
+## Proyectos destacados
+
 <p align="center">
-  <a href="#proyectos-destacados"><img src="assets/navegacion/explorar-proyectos.svg" width="192" alt="Explorar proyectos"></a>
+  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/">
+    <img src="assets/proyectos/umbral.svg" width="780" alt="Umbral Showcase360. Visitar el museo 3D.">
+  </a>
+</p>
+
+Museo web bilingüe con tres salas 3D, seis obras y una visita guiada.
+
+`JavaScript` `Three.js` `WebGL`
+
+<p>
+  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/"><img src="assets/proyectos/botones/visitar-museo.svg" width="170" alt="Visitar el museo"></a>
+  <a href="https://github.com/yefersonDcas/Umbral-SHOWCASE360"><img src="assets/proyectos/botones/codigo-umbral.svg" width="186" alt="Código de Umbral"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yefersonDcas/fisiopteryx">
+    <img src="assets/proyectos/fisiopteryx.svg" width="780" alt="FisiOpteryx. Ver el repositorio del recorrido web 3D.">
+  </a>
+</p>
+
+Recorrido virtual por la recepción, la sala de valoración y el gimnasio terapéutico de FisiOpteryx.
+
+`JavaScript` `Three.js` `WebGL`
+
+<p>
+  <a href="https://fisiopteryx-recorrido.slopedchina2.chatgpt.site/"><img src="assets/proyectos/botones/visitar-recorrido.svg" width="192" alt="Visitar el recorrido de FisiOpteryx"></a>
+  <a href="https://github.com/yefersonDcas/fisiopteryx"><img src="assets/proyectos/botones/codigo-fisiopteryx.svg" width="208" alt="Código de FisiOpteryx"></a>
+</p>
+
+</div>
+</details>
+</div>
+
+<p align="center">
   <a href="https://github.com/yefersonDcas?tab=repositories"><img src="assets/navegacion/ver-repositorios.svg" width="174" alt="Ver repositorios"></a>
 </p>
 
@@ -54,35 +99,3 @@
     <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
   </details>
 </div>
-
-## Proyectos destacados
-
-<p align="center">
-  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/">
-    <img src="assets/proyectos/umbral.svg" width="780" alt="Umbral Showcase360. Visitar el museo 3D.">
-  </a>
-</p>
-
-Museo web bilingüe con tres salas 3D, seis obras y una visita guiada.
-
-`JavaScript` `Three.js` `WebGL`
-
-<p>
-  <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/"><img src="assets/proyectos/botones/visitar-museo.svg" width="170" alt="Visitar el museo"></a>
-  <a href="https://github.com/yefersonDcas/Umbral-SHOWCASE360"><img src="assets/proyectos/botones/codigo-umbral.svg" width="186" alt="Código de Umbral"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/yefersonDcas/fisiopteryx">
-    <img src="assets/proyectos/fisiopteryx.svg" width="780" alt="FisiOpteryx. Ver el repositorio del recorrido web 3D.">
-  </a>
-</p>
-
-Recorrido virtual por la recepción, la sala de valoración y el gimnasio terapéutico de FisiOpteryx.
-
-`JavaScript` `Three.js` `WebGL`
-
-<p>
-  <a href="https://fisiopteryx-recorrido.slopedchina2.chatgpt.site/"><img src="assets/proyectos/botones/visitar-recorrido.svg" width="192" alt="Visitar el recorrido de FisiOpteryx"></a>
-  <a href="https://github.com/yefersonDcas/fisiopteryx"><img src="assets/proyectos/botones/codigo-fisiopteryx.svg" width="208" alt="Código de FisiOpteryx"></a>
-</p>
