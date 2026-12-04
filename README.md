@@ -73,16 +73,16 @@ Museo web bilingüe con tres salas 3D, seis obras y una visita guiada.
 </p>
 
 <p align="center">
-  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4/tree/main/ms-envios">
-    <img src="assets/proyectos/logired.svg" width="780" alt="LogiRed. Ver el servicio de envíos.">
+  <a href="https://github.com/yefersonDcas/fisiopteryx">
+    <img src="assets/proyectos/fisiopteryx.svg" width="780" alt="FisiOpteryx. Ver el repositorio del recorrido web 3D.">
   </a>
 </p>
 
-Aplicación de paquetería con microservicios REST. Mi aporte fue el servicio de envíos.
+Recorrido virtual por la recepción, la sala de valoración y el gimnasio terapéutico de FisiOpteryx.
 
-`Node.js` `Express` `MySQL`
+`JavaScript` `Three.js` `WebGL`
 
 <p>
-  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4/tree/main/ms-envios"><img src="assets/proyectos/botones/servicio-envios.svg" width="214" alt="Ver servicio de envíos"></a>
-  <a href="https://github.com/yefersonDcas/LogiRed-Nocturno-G4"><img src="assets/proyectos/botones/codigo-logired.svg" width="186" alt="Código de LogiRed"></a>
+  <a href="https://fisiopteryx-recorrido.slopedchina2.chatgpt.site/"><img src="assets/proyectos/botones/visitar-recorrido.svg" width="192" alt="Visitar el recorrido de FisiOpteryx"></a>
+  <a href="https://github.com/yefersonDcas/fisiopteryx"><img src="assets/proyectos/botones/codigo-fisiopteryx.svg" width="208" alt="Código de FisiOpteryx"></a>
 </p>

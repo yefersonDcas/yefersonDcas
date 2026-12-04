@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="186" height="44" viewBox="0 0 186 44" role="img" aria-labelledby="title">
-  <title id="title">Código de LogiRed</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="44" viewBox="0 0 208 44" role="img" aria-labelledby="title">
+  <title id="title">Código de FisiOpteryx</title>
   <defs>
     <linearGradient id="base" x2="0" y2="1">
       <stop stop-color="#304a41"/>
@@ -16,7 +16,7 @@
       <stop offset="1" stop-color="#dfb199" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="pastilla">
-      <rect x="1" y="1" width="184" height="39" rx="19.5"/>
+      <rect x="1" y="1" width="206" height="39" rx="19.5"/>
     </clipPath>
   </defs>
   <style>
@@ -27,11 +27,11 @@
     @keyframes barrer {
       0% { opacity: 0; transform: translateX(-76px); }
       3%, 14% { opacity: 1; }
-      19%, 100% { opacity: 0; transform: translateX(186px); }
+      19%, 100% { opacity: 0; transform: translateX(208px); }
     }
   </style>
-  <rect x=".5" y="3.5" width="185" height="40" rx="20" fill="#0e1818"/>
-  <rect x=".5" y=".5" width="185" height="40" rx="20" fill="url(#base)" stroke="url(#borde)"/>
+  <rect x=".5" y="3.5" width="207" height="40" rx="20" fill="#0e1818"/>
+  <rect x=".5" y=".5" width="207" height="40" rx="20" fill="url(#base)" stroke="url(#borde)"/>
   <g clip-path="url(#pastilla)">
     <path class="destello" d="M0 0h48l26 41H26Z" fill="url(#luz)"/>
   </g>
@@ -39,5 +39,5 @@
   <path d="M17.6 16.6l-3.8 3.9 3.8 3.9m7.8-7.8 3.8 3.9-3.8 3.9m-2.1-9.5-3.6 11.2"
         fill="none" stroke="#a4dac7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="43" y="26" fill="#f1f6f3" font-family="system-ui, Segoe UI, sans-serif"
-        font-size="15" font-weight="650">Código de LogiRed</text>
+        font-size="15" font-weight="650">Código de FisiOpteryx</text>
 </svg>
