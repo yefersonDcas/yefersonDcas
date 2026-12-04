@@ -11,17 +11,18 @@
   <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías y herramientas. HTML, CSS, Unity, Blender, WebGL, JavaScript, Node.js, Photoshop, Illustrator y Adobe Premiere.">
 </p>
 
+<!-- Los desplegables enmarcan el enlace central y pueden ocupar una fila completa al abrirse. -->
 <div align="center">
+<table align="left"><tr><td align="left">
 <details>
   <summary>
+    <!-- picture conserva el clic del desplegable en GitHub. -->
     <picture>
-      <source srcset="assets/navegacion/explorar-proyectos.svg">
-      <img src="assets/navegacion/explorar-proyectos.svg" width="192" align="middle" alt="Explorar proyectos">
+      <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/explorar-proyectos.svg">
+      <img src="assets/navegacion/explorar-proyectos.svg" align="middle" alt="Explorar proyectos">
     </picture>
   </summary>
-<div align="left">
-
-## Proyectos destacados
+  <a id="proyectos-destacados" name="proyectos-destacados"></a><br>
 
 <p align="center">
   <a href="https://yefersondcas.github.io/Umbral-SHOWCASE360/">
@@ -53,49 +54,55 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
   <a href="https://github.com/yefersonDcas/fisiopteryx"><img src="assets/proyectos/botones/codigo-fisiopteryx.svg" width="208" alt="Código de FisiOpteryx"></a>
 </p>
 
-</div>
 </details>
-</div>
+</td></tr></table>
 
-<p align="center">
-  <a href="https://github.com/yefersonDcas?tab=repositories"><img src="assets/navegacion/ver-repositorios.svg" width="174" alt="Ver repositorios"></a>
-</p>
+<a href="https://github.com/yefersonDcas?tab=repositories">
+  <picture>
+    <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/ver-repositorios.svg">
+    <img src="assets/navegacion/ver-repositorios.svg" align="middle" alt="Ver repositorios">
+  </picture>
+</a>
 
-<div align="center">
-  <details>
-    <summary>
-      <!-- picture mantiene la imagen como parte del control desplegable en GitHub. -->
-      <picture>
-        <source srcset="assets/navegacion/mas-informacion.svg">
-        <img src="assets/navegacion/mas-informacion.svg" width="174" align="middle" alt="Más información">
-      </picture>
-    </summary>
-    <h3>Actividad en GitHub</h3>
-    <p>
-      <picture>
-        <source srcset="assets/actividad/estadisticas.svg">
-        <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=stagger&amp;duration=1.8" alt="Estadísticas de GitHub de Yeferson David Casso Ruiz">
-      </picture>
-      <picture>
-        <source srcset="assets/actividad/lenguajes.svg">
-        <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yefersonDcas&amp;exclude_repos=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=draw&amp;duration=2.1" alt="Lenguajes principales por repositorio">
-      </picture>
-      <picture>
-        <source srcset="assets/actividad/horario.svg">
-        <img width="260" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yefersonDcas&amp;timeZone=America%2FBogota&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=draw&amp;duration=2.3" alt="Commits por hora en el horario de Bogotá">
-      </picture>
-    </p>
-    <p>
-      <picture>
-        <source srcset="assets/actividad/contribuciones.svg">
-        <img width="440" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=sequence&amp;duration=2.8" alt="Resumen de contribuciones públicas">
-      </picture>
-      <picture>
-        <source srcset="assets/actividad/rachas.svg">
-        <img width="330" align="middle" src="https://streak-stats.demolab.com/?user=yefersonDcas&amp;theme=dark&amp;background=182223&amp;border=3B514D&amp;stroke=3B514D&amp;ring=8CCABB&amp;fire=DFB199&amp;currStreakNum=E5EEEB&amp;sideNums=E5EEEB&amp;currStreakLabel=ACDBCE&amp;sideLabels=ACDBCE&amp;dates=B1C5BE&amp;locale=es&amp;card_width=520&amp;card_height=170&amp;disable_animations=true" alt="Contribuciones totales, racha actual y racha más larga">
-      </picture>
-    </p>
-    <p>En <strong>Umbral</strong>, la interfaz permite recorrer el museo en español o inglés e incluye una vista 2D.</p>
-    <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
-  </details>
+<table align="right"><tr><td align="left">
+<details>
+  <summary>
+    <picture>
+      <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/mas-informacion.svg">
+      <img src="assets/navegacion/mas-informacion.svg" align="middle" alt="Más información">
+    </picture>
+  </summary>
+  <a id="actividad-en-github" name="actividad-en-github"></a><br>
+  <div align="center">
+  <p>
+    <picture>
+      <source srcset="assets/actividad/estadisticas.svg">
+      <img width="258" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=stagger&amp;duration=1.8" alt="Estadísticas de GitHub de Yeferson David Casso Ruiz">
+    </picture>
+    <picture>
+      <source srcset="assets/actividad/lenguajes.svg">
+      <img width="258" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yefersonDcas&amp;exclude_repos=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=draw&amp;duration=2.1" alt="Lenguajes principales por repositorio">
+    </picture>
+    <picture>
+      <source srcset="assets/actividad/horario.svg">
+      <img width="258" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yefersonDcas&amp;timeZone=America%2FBogota&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=draw&amp;duration=2.3" alt="Commits por hora en el horario de Bogotá">
+    </picture>
+  </p>
+  <p>
+    <picture>
+      <source srcset="assets/actividad/contribuciones.svg">
+      <img width="440" align="middle" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yefersonDcas&amp;theme=github_dark&amp;bg_color=182223&amp;title_color=ACDBCE&amp;text_color=E5EEEB&amp;icon_color=AACCBF&amp;chart_color=8CCABB&amp;border_color=3B514D&amp;animation=sequence&amp;duration=2.8" alt="Resumen de contribuciones públicas">
+    </picture>
+    <picture>
+      <source srcset="assets/actividad/rachas.svg">
+      <img width="330" align="middle" src="https://streak-stats.demolab.com/?user=yefersonDcas&amp;theme=dark&amp;background=182223&amp;border=3B514D&amp;stroke=3B514D&amp;ring=8CCABB&amp;fire=DFB199&amp;currStreakNum=E5EEEB&amp;sideNums=E5EEEB&amp;currStreakLabel=ACDBCE&amp;sideLabels=ACDBCE&amp;dates=B1C5BE&amp;locale=es&amp;card_width=520&amp;card_height=170&amp;disable_animations=true" alt="Contribuciones totales, racha actual y racha más larga">
+    </picture>
+  </p>
+  <p>En <strong>Umbral</strong>, la interfaz permite recorrer el museo en español o inglés e incluye una vista 2D.</p>
+  <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
+  </div>
+</details>
+</td></tr></table>
+
+<br clear="all">
 </div>
