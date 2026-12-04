@@ -13,7 +13,7 @@
 
 <!-- Los desplegables enmarcan el enlace central y pueden ocupar una fila completa al abrirse. -->
 <div align="center">
-<table align="left"><tr><td align="left">
+<table align="left"><tr><td  padding: 4px 6px;>
 <details>
   <summary>
     <!-- picture conserva el clic del desplegable en GitHub. -->
@@ -64,7 +64,7 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
   </picture>
 </a>
 
-<table align="right"><tr><td align="left">
+<table align="right"><tr><td padding: 4px 6px;>
 <details>
   <summary>
     <picture>
