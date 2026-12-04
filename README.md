@@ -11,9 +11,8 @@
   <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías y herramientas. HTML, CSS, Unity, Blender, WebGL, JavaScript, Node.js, Photoshop, Illustrator y Adobe Premiere.">
 </p>
 
-<!-- Los desplegables enmarcan el enlace central y pueden ocupar una fila completa al abrirse. -->
-<div align="center">
-<table align="left"><tr><td  padding: 4px 6px;>
+<!-- Las tablas independientes permiten que cada desplegable ocupe una fila completa al abrirse. -->
+<table align="left"><tr><td align="center">
 <details>
   <summary>
     <!-- picture conserva el clic del desplegable en GitHub. -->
@@ -57,14 +56,16 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
 </details>
 </td></tr></table>
 
+<table align="left"><tr><td align="center">
 <a href="https://github.com/yefersonDcas?tab=repositories">
   <picture>
     <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/ver-repositorios.svg">
     <img src="assets/navegacion/ver-repositorios.svg" align="middle" alt="Ver repositorios">
   </picture>
 </a>
+</td></tr></table>
 
-<table align="right"><tr><td padding: 4px 6px;>
+<table align="left"><tr><td align="center">
 <details>
   <summary>
     <picture>
@@ -105,4 +106,3 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
 </td></tr></table>
 
 <br clear="all">
-</div>
