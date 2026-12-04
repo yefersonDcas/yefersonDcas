@@ -11,8 +11,8 @@
   <img src="assets/perfil-tecnologias.svg" width="780" alt="Tecnologías y herramientas. HTML, CSS, Unity, Blender, WebGL, JavaScript, Node.js, Photoshop, Illustrator y Adobe Premiere.">
 </p>
 
-<!-- Las tablas independientes permiten que cada desplegable ocupe una fila completa al abrirse. -->
-<table align="left"><tr><td align="center">
+<div align="center">
+
 <details>
   <summary>
     <!-- picture conserva el clic del desplegable en GitHub. -->
@@ -54,18 +54,16 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
 </p>
 
 </details>
-</td></tr></table>
 
-<table align="left"><tr><td align="center">
+<p>
 <a href="https://github.com/yefersonDcas?tab=repositories">
   <picture>
     <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/ver-repositorios.svg">
     <img src="assets/navegacion/ver-repositorios.svg" align="middle" alt="Ver repositorios">
   </picture>
 </a>
-</td></tr></table>
+</p>
 
-<table align="left"><tr><td align="center">
 <details>
   <summary>
     <picture>
@@ -103,6 +101,5 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
   <p>En <strong>LogiRed</strong>, el servicio de envíos conecta clientes y conductores mediante APIs REST.</p>
   </div>
 </details>
-</td></tr></table>
 
-<br clear="all">
+</div>
