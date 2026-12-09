@@ -49,7 +49,7 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
 `JavaScript` `Three.js` `WebGL`
 
 <p>
-  <a href="https://fisiopteryx-recorrido.slopedchina2.chatgpt.site/"><img src="assets/proyectos/botones/visitar-recorrido.svg" width="192" alt="Visitar el recorrido de FisiOpteryx"></a>
+  <a href="https://yefersondcas.github.io/fisiopteryx/"><img src="assets/proyectos/botones/visitar-recorrido.svg" width="192" alt="Visitar el recorrido de FisiOpteryx"></a>
   <a href="https://github.com/yefersonDcas/fisiopteryx"><img src="assets/proyectos/botones/codigo-fisiopteryx.svg" width="208" alt="Código de FisiOpteryx"></a>
 </p>
 
