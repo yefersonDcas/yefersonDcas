@@ -56,6 +56,12 @@ Recorrido virtual por la recepción, la sala de valoración y el gimnasio terap�
 </details>
 
 <p>
+<a href="https://yefersondcas.github.io/Portafolio/">
+  <picture>
+    <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/ver-portafolio.svg">
+    <img src="assets/navegacion/ver-portafolio.svg" align="middle" alt="Ver portafolio">
+  </picture>
+</a>
 <a href="https://github.com/yefersonDcas?tab=repositories">
   <picture>
     <source media="(min-width: 500px) and (max-width: 1080px)" srcset="assets/navegacion/compacto/ver-repositorios.svg">

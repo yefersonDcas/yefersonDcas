@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="72" viewBox="0 0 100 72" role="img" aria-labelledby="title">
+  <title id="title">Ver portafolio</title>
+  <defs>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#304a41"/>
+      <stop offset="1" stop-color="#21342e"/>
+    </linearGradient>
+    <linearGradient id="borde" x2="0" y2="1">
+      <stop stop-color="#b59a84"/>
+      <stop offset="1" stop-color="#435f56"/>
+    </linearGradient>
+    <linearGradient id="luz">
+      <stop stop-color="#bde9d6" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#d4f5df" stop-opacity=".32"/>
+      <stop offset=".61" stop-color="#dfb199" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#dfb199" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="marco">
+      <rect x="1" y="1" width="98" height="68" rx="15"/>
+    </clipPath>
+  </defs>
+  <style>
+    .destello { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .destello { animation: barrer 7.5s linear -2s infinite; }
+    }
+    @keyframes barrer {
+      0% { opacity: 0; transform: translateX(-54px); }
+      3%, 14% { opacity: 1; }
+      19%, 100% { opacity: 0; transform: translateX(100px); }
+    }
+  </style>
+  <rect x=".5" y="2.5" width="99" height="69" rx="16" fill="#0e1818"/>
+  <rect x=".5" y=".5" width="99" height="69" rx="16" fill="url(#base)" stroke="url(#borde)"/>
+  <g clip-path="url(#marco)">
+    <path class="destello" d="M0 0h29l25 69H25Z" fill="url(#luz)"/>
+  </g>
+  <g transform="translate(28.5 -2)">
+    <rect x="9" y="8" width="25" height="25" rx="8" fill="#1d302b" stroke="#547468"/>
+    <g fill="none" stroke="#dfb199" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="14.5" y="14.5" width="14" height="12" rx="2"/>
+      <path d="M15 18h13m-10 2.5 2 1.7-2 1.7m4.6 0h2.7"/>
+    </g>
+  </g>
+  <text x="50" y="46" text-anchor="middle" fill="#f1f6f3" font-family="system-ui, Segoe UI, sans-serif"
+        font-size="17" font-weight="650" letter-spacing="-.3">Ver<tspan x="50" y="63">portafolio</tspan></text>
+</svg>
